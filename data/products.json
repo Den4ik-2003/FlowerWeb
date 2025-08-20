@@ -1,0 +1,144 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Букет 11 червоних тюльпанів",
+      "img": "./Image/redF11.jpg",
+      "price": 1000,
+      "category": "smallBouquets"
+    },
+    {
+      "id": 2,
+      "name": "Букет 11 білих тюльпанів",
+      "img": "./Image/whiteF11.jpg",
+      "price": 1000,
+      "category": "smallBouquets"
+    },
+    {
+      "id": 3,
+      "name": "Букет 11 рожевих тюльпанів",
+      "img": "./Image/pinkF11.jpg",
+      "price": 1000,
+      "category": "smallBouquets"
+    },
+    {
+      "id": 4,
+      "name": "Букет 25 червоних тюльпанів",
+      "img": "./Image/redF25.jpg",
+      "price": 2500,
+      "category": "largeBouquets"
+    },
+    {
+      "id": 5,
+      "name": "Букет 25 білих тюльпанів",
+      "img": "./Image/whiteF25.jpg",
+      "price": 2500,
+      "category": "largeBouquets"
+    },
+    {
+      "id": 6,
+      "name": "Букет 25 рожевих тюльпанів",
+      "img": "./Image/pinkF25.jpg",
+      "price": 2500,
+      "category": "largeBouquets"
+    },
+    {
+      "id": 7,
+      "name": "Букет 51 червоний тюльпан",
+      "img": "./Image/redF51.jpg",
+      "price": 5000,
+      "category": "largeBouquets"
+    },
+    {
+      "id": 8,
+      "name": "Букет 51 білих тюльпанів",
+      "img": "./Image/whiteF51.jpg",
+      "price": 5000,
+      "category": "largeBouquets"
+    },
+    {
+      "id": 9,
+      "name": "Букет 51 рожевих тюльпанів",
+      "img": "./Image/pinkF51.jpg",
+      "price": 5000,
+      "category": "largeBouquets"
+    },
+    {
+      "id": 10,
+      "name": "Іграшка ведмідь з квітів",
+      "img": "./Image/img4.jpg",
+      "price": 500,
+      "category": "toys"
+    },
+    {
+      "id": 11,
+      "name": "Іграшка ведмідь з квітів",
+      "img": "./Image/img3.jpg",
+      "price": 500,
+      "category": "toys"
+    },
+    {
+      "id": 12,
+      "name": "Іграшка заєць у коробці",
+      "img": "./Image/img2.jpg",
+      "price": 500,
+      "category": "toys"
+    },
+    {
+      "id": 13,
+      "name": "Іграшка ведмідь у коробці",
+      "img": "./Image/img1.jpg",
+      "price": 500,
+      "category": "toys"
+    },
+    {
+      "id": 14,
+      "name": "Один шарик червоного кольору",
+      "img": "./Image/redBallon.png",
+      "price": 5,
+      "category": "balloons"
+    },
+    {
+      "id": 15,
+      "name": "Один шарик синього кольору",
+      "img": "./Image/blueBallon.png",
+      "price": 5,
+      "category": "balloons"
+    },
+    {
+      "id": 16,
+      "name": "Один шарик жовтого кольору",
+      "img": "./Image/yellowBallon.png",
+      "price": 5,
+      "category": "balloons"
+    },
+    {
+      "id": 17,
+      "name": "Один шарик зеленого кольору",
+      "img": "./Image/greenBallon.png",
+      "price": 5,
+      "category": "balloons"
+    },
+    {
+      "id": 18,
+      "name": "Один шарик фіолетового кольору",
+      "img": "./Image/purpleBallon.png",
+      "price": 5,
+      "category": "balloons"
+    },
+    {
+      "id": 19,
+      "name": "Іграшка ведмідь з квітів",
+      "img": "./Image/img5.jpg",
+      "price": 500,
+      "category": "toys"
+    },
+    {
+      "id": 20,
+      "name": "Іграшка ведмідь з квітів",
+      "img": "./Image/img6.jpg",
+      "price": 500,
+      "category": "toys"
+    }
+  ]
+}

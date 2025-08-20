@@ -1,0 +1,33 @@
+.mainScreen {
+  background-image: url("/Image/bg_img.png");
+  height: 100vh;
+  background-size: cover;
+  background-color: #e2dbd4;
+}
+
+.mainText {
+  width: 35%;
+}
+
+.mainText h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  padding-top: 45%;
+}
+
+.btn {
+  padding: 16px 36px;
+  background-color: #481b68;
+  border-radius: 30px;
+  color: #fff;
+  border: 0;
+  margin-top: 28px;
+  box-shadow: 5px 1px 22px 3px #481b68;
+  cursor: pointer;
+  transition: .5s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}

@@ -1,0 +1,26 @@
+.gallery {
+    background-color: #38303B;
+    padding-bottom: 52px;
+}
+
+.gallery h1 {
+    padding-top: 62px;
+    margin-bottom: 36px;
+    color: #E2DBD4;
+    width: 30%;
+}
+
+.imageGallery {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.imageGallery img {
+    transition: .5s;
+    cursor: pointer;
+}
+
+.imageGallery img:hover {
+    transform: scale(1.1);
+}

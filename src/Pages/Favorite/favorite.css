@@ -1,0 +1,30 @@
+.favorite {
+    background-color: #E2DBD4;
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.favoriteNull {
+    padding: 25px 0;
+    margin: 0 auto;
+}
+
+.favoriteBuy {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.btn3 {
+    margin-top: 0;
+}
+
+#delete {
+    height: 35px;
+    cursor: pointer;
+}

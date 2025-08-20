@@ -1,0 +1,36 @@
+.flowers {
+  background-color: #e2dbd4;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 50px;
+}
+
+.ordersInfo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.ordersInfo .btn3 {
+    margin-top: 0;
+    margin-right: 20px;
+} 
+
+.cardName {
+    height: 5vh;
+}
+
+.cardIcon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flowerCard .ordersInfo img {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}

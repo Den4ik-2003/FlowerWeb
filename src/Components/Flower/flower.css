@@ -1,0 +1,86 @@
+.flower {
+  background-color: #e2dbd4;
+  padding: 82px 0;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.cardsFlower {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+}
+
+.flowerCard {
+  width: 250px;
+  padding: 25px 25px;
+  background-color: #d0c5c8;
+  text-align: center;
+}
+
+.flowerCard .cardImage {
+  margin-top: 10px;
+  height: 20vh;
+}
+
+.cardName {
+  font-size: 18px;
+}
+
+.flowerCard img {
+  height: 35vh;
+}
+
+.btn3 {
+  padding: 10px 36px;
+  background-color: #481b68;
+  border-radius: 30px;
+  color: #fff;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.5s;
+  border: 0;
+}
+
+.btn3:hover {
+  transform: scale(1.1);
+}
+
+.flowerNav {
+  margin: 25px 0;
+}
+
+.flowerList {
+  margin-top: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.flowerListActive {
+    list-style-type: disc;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.flowerText {
+    margin: 15px 0;
+}
+
+.btn2 {
+    border: 2px solid #481B68;
+    padding: 13px 35px;
+    border-radius: 30px;
+    background-color: inherit;
+    color: #481B68;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.btn2:hover {
+    background-color: #481B68;
+    color: #fff;
+}

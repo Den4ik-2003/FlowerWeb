@@ -1,0 +1,32 @@
+.twoScreen {
+    padding-top: 15px;
+    background-color: #38303B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.twoScreen div h1 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #E2DBD4;
+    margin-bottom: 33px;
+}
+
+.twoCards {
+    display: flex;
+    gap: 80px;
+}
+
+.twoCard {
+    width: 30%;
+}
+
+.twoCard img {
+    height: 15vh;
+}
+
+.twoCard p {
+    color: #CFC3C6;
+    margin-top: 32px;
+}

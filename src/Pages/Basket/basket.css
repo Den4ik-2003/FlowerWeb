@@ -1,0 +1,47 @@
+.basketNull {
+  margin: 0 auto;
+  padding: 50px 0;
+}
+
+.basket {
+  background-color: #e2dbd4;
+}
+
+.oplata {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 20px 71px;
+}
+
+.price2 {
+    margin-right: 10px;
+}
+
+.price1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.price1 img {
+    height: 30px;
+    cursor: pointer;
+}
+
+.btn4 {
+  padding: 16px 36px;
+  background-color: #481b68;
+  border-radius: 30px;
+  color: #fff;
+  border: 0;
+  margin-left: 15px;
+  box-shadow: 5px 1px 22px 3px #481b68;
+  cursor: pointer;
+  transition: .5s;
+}
+
+.btn4:hover {
+  transform: scale(1.1);
+}

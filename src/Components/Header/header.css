@@ -1,0 +1,48 @@
+.header {
+    padding-top: 32px;
+    padding-bottom: 32px;
+    background-color: #E2DBD4;
+}
+
+.logo {
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav_img {
+    display: flex;
+    align-items: center;
+}
+
+.nav_img li {
+    cursor: pointer;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    cursor: pointer;
+}
+
+.menu {
+    font-weight: 800;
+    font-size: 18px;
+    opacity: .8;
+    transition: .5s;
+    color: #000;
+}
+
+.menu:hover {
+    opacity: 1;
+    color: #481B68;
+}
+
+.like {
+    margin-right: 40px;
+}
